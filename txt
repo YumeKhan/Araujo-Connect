@@ -1,0 +1,13 @@
+Forma de uso.
+
+01: Ativar o Servidor: 
+cd backend
+python main.py
+
+02: Ativar o Painel do Técnico (Gestão):
+cd admin_app
+python main.py
+
+03: Ativar o Informativo do Cliente (O Jornal):
+cd client_app
+python main.py
